@@ -1,0 +1,191 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "display_name": "Bell Pepper – Bacterial Spot",
+    "crop": "Bell Pepper",
+    "status": "diseased",
+    "description": "A bacterial infection (Xanthomonas spp.) causing small, water-soaked, dark lesions on leaves and fruit that can lead to defoliation and reduced yield.",
+    "treatment": [
+      "Remove and destroy infected leaves and fruit to limit spread.",
+      "Apply a copper-based bactericide spray every 7-10 days, especially after rain.",
+      "Avoid overhead irrigation; water at the base of plants to keep foliage dry.",
+      "Rotate crops with non-solanaceous plants for at least 2 years.",
+      "Use certified disease-free seed or transplants next season."
+    ]
+  },
+  "Pepper__bell___healthy": {
+    "display_name": "Bell Pepper – Healthy",
+    "crop": "Bell Pepper",
+    "status": "healthy",
+    "description": "No signs of disease detected. The leaf shows the uniform green color and texture of a healthy bell pepper plant.",
+    "treatment": [
+      "Continue regular watering and balanced fertilization.",
+      "Monitor weekly for early signs of pests or disease.",
+      "Maintain good air circulation between plants."
+    ]
+  },
+  "Potato___Early_blight": {
+    "display_name": "Potato – Early Blight",
+    "crop": "Potato",
+    "status": "diseased",
+    "description": "A fungal disease (Alternaria solani) producing concentric 'target-spot' brown lesions on lower leaves first, which can spread upward and reduce tuber yield.",
+    "treatment": [
+      "Remove and destroy heavily infected lower leaves.",
+      "Apply a chlorothalonil or azoxystrobin-based fungicide on a 7-10 day schedule.",
+      "Ensure adequate plant spacing for airflow and faster leaf drying.",
+      "Avoid overhead irrigation late in the day.",
+      "Practice 2-3 year crop rotation away from potatoes and tomatoes."
+    ]
+  },
+  "Potato___Late_blight": {
+    "display_name": "Potato – Late Blight",
+    "crop": "Potato",
+    "status": "diseased",
+    "description": "A fast-spreading, aggressive disease caused by the oomycete Phytophthora infestans, producing dark, water-soaked lesions with white fungal growth on leaf undersides. Can destroy a field within days under cool, wet conditions.",
+    "treatment": [
+      "Act immediately — remove and destroy infected plants to prevent rapid spread.",
+      "Apply a protectant fungicide (e.g. mancozeb or a systemic like metalaxyl) preventively in wet weather.",
+      "Improve field drainage and avoid waterlogging.",
+      "Destroy volunteer potato plants and infected tubers; do not compost them.",
+      "Plant certified late-blight-resistant potato varieties going forward."
+    ]
+  },
+  "Potato___healthy": {
+    "display_name": "Potato – Healthy",
+    "crop": "Potato",
+    "status": "healthy",
+    "description": "No signs of disease detected. The leaf shows healthy potato foliage coloring and structure.",
+    "treatment": [
+      "Continue routine watering and fertilization schedule.",
+      "Hill soil around stems as plants grow to protect developing tubers.",
+      "Scout fields weekly, particularly after rainy periods."
+    ]
+  },
+  "Tomato_Bacterial_spot": {
+    "display_name": "Tomato – Bacterial Spot",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "Caused by Xanthomonas bacteria, this disease produces small, dark, greasy-looking spots on leaves and fruit, reducing market quality.",
+    "treatment": [
+      "Remove and discard infected plant debris; do not compost it.",
+      "Apply copper-based sprays at the first sign of symptoms.",
+      "Avoid working in fields when foliage is wet to limit spread.",
+      "Use drip irrigation instead of overhead sprinklers.",
+      "Rotate with non-host crops for at least 1-2 seasons."
+    ]
+  },
+  "Tomato_Early_blight": {
+    "display_name": "Tomato – Early Blight",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "A fungal disease (Alternaria solani) causing brown spots with concentric rings, typically starting on older, lower leaves.",
+    "treatment": [
+      "Prune and discard affected lower leaves promptly.",
+      "Apply a fungicide containing chlorothalonil or copper at first symptoms.",
+      "Stake or cage plants to improve airflow and reduce soil contact.",
+      "Mulch around the base to prevent soil splash onto leaves.",
+      "Rotate tomato planting locations each season."
+    ]
+  },
+  "Tomato_Late_blight": {
+    "display_name": "Tomato – Late Blight",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "Caused by Phytophthora infestans, this aggressive disease creates large, dark, water-soaked patches on leaves and stems, often with a pale green halo, and can collapse a crop quickly in cool, humid weather.",
+    "treatment": [
+      "Remove and destroy infected plants immediately to slow the outbreak.",
+      "Apply a systemic or protectant fungicide labeled for late blight before/at first symptoms.",
+      "Improve airflow through wider spacing and pruning.",
+      "Avoid overhead watering, especially in the evening.",
+      "Monitor local blight forecasts and act preventively during high-risk weather."
+    ]
+  },
+  "Tomato_Leaf_Mold": {
+    "display_name": "Tomato – Leaf Mold",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "A fungal disease (Passalora fulva) common in humid greenhouse conditions, causing pale yellow spots on upper leaf surfaces and olive-green mold underneath.",
+    "treatment": [
+      "Increase ventilation to lower humidity, especially in greenhouses/tunnels.",
+      "Remove and destroy infected leaves as soon as they're spotted.",
+      "Apply a fungicide containing chlorothalonil or copper if conditions stay humid.",
+      "Avoid wetting foliage during watering.",
+      "Choose leaf-mold-resistant tomato varieties for future plantings."
+    ]
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "display_name": "Tomato – Septoria Leaf Spot",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "Caused by the fungus Septoria lycopersici, producing many small, circular spots with dark borders and light centers, usually starting on lower leaves.",
+    "treatment": [
+      "Remove infected lower leaves and destroy fallen debris.",
+      "Apply a fungicide (chlorothalonil or copper-based) at first sign of spotting.",
+      "Mulch beds to reduce soil splash onto leaves.",
+      "Water at the soil line rather than overhead.",
+      "Rotate tomato beds yearly and avoid planting in the same soil consecutively."
+    ]
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "display_name": "Tomato – Two-Spotted Spider Mite Damage",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "Tiny sap-sucking pests that cause stippled, yellowing leaves with fine webbing, especially in hot, dry conditions. Not a disease but a pest infestation.",
+    "treatment": [
+      "Spray leaves (top and underside) with a strong jet of water to dislodge mites.",
+      "Apply insecticidal soap or horticultural oil, covering leaf undersides thoroughly.",
+      "Introduce natural predators such as predatory mites or ladybugs if feasible.",
+      "Keep plants well-watered, as drought-stressed plants are more susceptible.",
+      "Avoid excess nitrogen fertilizer, which favors mite reproduction."
+    ]
+  },
+  "Tomato_Target_Spot": {
+    "display_name": "Tomato – Target Spot",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "A fungal disease (Corynespora cassiicola) causing brown, target-like concentric lesions on leaves, stems, and fruit.",
+    "treatment": [
+      "Remove and destroy infected plant material.",
+      "Apply a fungicide containing azoxystrobin or chlorothalonil at early symptoms.",
+      "Improve air circulation through proper spacing and pruning.",
+      "Avoid prolonged leaf wetness from overhead irrigation.",
+      "Rotate crops and avoid planting tomatoes in the same spot consecutively."
+    ]
+  },
+  "Tomato_Tomato_YellowLeaf__Curl_Virus": {
+    "display_name": "Tomato – Yellow Leaf Curl Virus",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "A viral disease spread by whiteflies, causing upward leaf curling, yellowing, and stunted growth. There is no cure once infected — management focuses on prevention and vector control.",
+    "treatment": [
+      "Remove and destroy infected plants immediately to reduce virus spread.",
+      "Control whitefly populations with insecticidal soap, yellow sticky traps, or approved insecticides.",
+      "Use reflective mulches to deter whiteflies from landing on plants.",
+      "Plant virus-resistant tomato varieties where available.",
+      "Avoid introducing new transplants from sources with whitefly issues."
+    ]
+  },
+  "Tomato_Tomato_mosaic_virus": {
+    "display_name": "Tomato – Mosaic Virus",
+    "crop": "Tomato",
+    "status": "diseased",
+    "description": "A viral disease causing mottled light/dark green patterns, leaf curling, and stunted plant growth. Spreads through contact, tools, and infected seed.",
+    "treatment": [
+      "Remove and destroy infected plants — there is no chemical cure for viral infections.",
+      "Disinfect tools and hands after handling infected plants to avoid spreading the virus.",
+      "Avoid tobacco use near plants, as the virus can be tobacco-borne.",
+      "Use certified virus-free seed and resistant varieties going forward.",
+      "Control aphid populations, as they can spread the virus between plants."
+    ]
+  },
+  "Tomato_healthy": {
+    "display_name": "Tomato – Healthy",
+    "crop": "Tomato",
+    "status": "healthy",
+    "description": "No signs of disease detected. The leaf shows the healthy green coloring and structure typical of an unaffected tomato plant.",
+    "treatment": [
+      "Maintain a consistent watering schedule, avoiding wet foliage overnight.",
+      "Fertilize according to growth stage needs.",
+      "Continue routine scouting for early pest or disease signs."
+    ]
+  }
+}

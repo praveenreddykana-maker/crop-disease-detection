@@ -1,0 +1,40 @@
+# Datasets (too large for git — see data/README.md for download instructions)
+data/raw/
+data/train/
+data/valid/
+data/test/
+*.zip
+
+# Trained models (large binary files — use Git LFS or GitHub Releases)
+model/*.h5
+model/*.keras
+model/*.tflite
+
+# Uploaded images at runtime
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+env/
+.venv/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+kaggle.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Reports (generated, not tracked)
+reports/*.png
